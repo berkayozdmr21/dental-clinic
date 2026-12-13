@@ -1,0 +1,15 @@
+.DS_Store
+# .NET
+bin/
+obj/
+App_Data/
+# web
+node_modules/
+dist/
+# mobil
+mobile/build/
+mobile/.dart_tool/
+# yerel ayarlar: panel şifresi burada, depoya girmez
+appsettings.Development.json
+# editör / işletim sistemi
+.DS_Store
